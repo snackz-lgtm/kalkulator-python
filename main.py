@@ -29,9 +29,9 @@ def hitung(angka1, operator, angka2):
 
 def main():
     print("=== KALKULATOR SEDERHANA ===")
-    angka1 = float(input("Masukkan angka pertama: "))
+    angka1 = input_angka("Masukkan angka pertama: ")
     operator = input("Pilih operator (+, -, *, /, **, %): ")
-    angka2 = float(input("Masukkan angka kedua: "))
+    angka2 = input_angka("Masukkan angka kedua: ")
     print("Hasil:", hitung(angka1, operator, angka2))
 
 
