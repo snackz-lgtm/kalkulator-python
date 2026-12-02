@@ -1,0 +1,10 @@
+def input_angka(pesan):
+    while True:
+        try:
+            return float(input(pesan))
+        except ValueError:
+            print("Input harus berupa angka! Coba lagi.")
+elif operator == "/":
+        if angka2 == 0:
+            return "Error: tidak bisa membagi dengan nol"
+        return angka1 / angka2
