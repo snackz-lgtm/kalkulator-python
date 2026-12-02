@@ -1,0 +1,18 @@
+def tampilkan_menu():
+    print("=== KALKULATOR SEDERHANA ===")
+    print("Operator tersedia: +  -  *  /  **  %")
+
+
+def main():
+    tampilkan_menu()
+    while True:
+        angka1 = input_angka("\nMasukkan angka pertama: ")
+        operator = input("Pilih operator (+, -, *, /, **, %): ")
+        angka2 = input_angka("Masukkan angka kedua: ")
+
+        print("Hasil:", hitung(angka1, operator, angka2))
+
+        lagi = input("Hitung lagi? (y/n): ").lower()
+        if lagi != "y":
+            print("Terima kasih!")
+            break
