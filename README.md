@@ -29,7 +29,7 @@ flowchart TD
     I -- Ya --> B
     I -- Tidak --> J(["Selesai"])
 ```
-##Daftar Kontributor
+## Daftar Kontributor
 
 | Nama | NIM | Akun GitHub | Peran |
 | :--- | :--- | :--- | :--- |
