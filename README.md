@@ -14,6 +14,7 @@ Dapat menghitung berulang kali sampai pengguna memilih keluar
 
 #BRILIANA
 
+```
 flowchart TD
     A(["Mulai"]) --> B[/"Input angka pertama, operator, angka kedua"/]
     B --> C{"Input valid?"}
@@ -27,5 +28,12 @@ flowchart TD
     H --> I
     I -- Ya --> B
     I -- Tidak --> J(["Selesai"])
+```
+##Daftar Kontributor
 
-#HILERY
+| Nama | NIM | Akun GitHub | Peran |
+| :--- | :--- | :--- | :--- |
+| Briliana Wurangian | 260211060085 | https://github.com/brilianawurangain | Anggota |
+| Hilery Assa | 260211060096 | https://github.com/zZhileryAss4 | Anggota |
+| Nackanro Simon | 260211060107 | https://github.com/snackz-lqtm | Project Maintainer |
+| Solafide Langi | 260211060108 | https://github.com/jetl-svg | Anggota |
