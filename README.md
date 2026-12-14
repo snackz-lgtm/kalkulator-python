@@ -12,7 +12,32 @@ Pembagian (/), dengan penanganan pembagian dengan nol
 Validasi input yang bukan angka atau operator yang tidak dikenal
 Dapat menghitung berulang kali sampai pengguna memilih keluar
 
-#BRILIANA
+## Panduan Instalasi
+
+Prasyarat: Python 3 dan Git. Tidak perlu library tambahan.
+
+```bash
+git clone https://github.com/snackz-lgtm/kalkulator-python
+cd kalkulator-python
+```
+
+## Panduan Menjalankan
+
+```bash
+python kalkulator.py
+```
+
+Di Linux atau macOS, gunakan python3 kalkulator.py jika perintah di atas tidak dikenali.
+
+### Contoh penggunaan
+
+```text
+Masukkan angka pertama: 10
+Masukkan operator (+, -, *, /): *
+Masukkan angka kedua: 5
+Hasil: 50.0
+Hitung lagi? (y/n): n
+```
 
 ```
 flowchart TD
